@@ -1,0 +1,14 @@
+.gitignore
+README.md
+config/__init__.py
+config/playwright.conf.py
+config/playwright_config.py
+pytest.ini
+requirements.txt
+run_tests.py
+setup.py
+tests/__init__.py
+tests/conftest.py
+tests/test_example.py
+utils/__init__.py
+utils/browser_utils.py
